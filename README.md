@@ -19,7 +19,7 @@
 ## کلون و شروع فرانت
 
 ```bash
-git clone <TEMPLATE_REPO_URL> my-project
+git clone https://github.com/hravd/init_project.git my-project
 cd my-project/apps/web
 npm install
 npm run dev
