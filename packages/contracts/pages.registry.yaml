@@ -1,0 +1,21 @@
+# Page registry — keep in sync with apps/web/app routes.
+# status: draft | in_review | client_approved | deferred
+
+version: 1
+pages:
+  - id: page_home
+    path: /
+    title: خانه پروتوتایپ
+    owner_team: product
+    status: draft
+    depends_on: []
+    notes: Entry listing for sample prototype pages.
+
+  - id: page_sample_contact
+    path: /sample/contact
+    title: نمونه تماس
+    owner_team: product
+    status: draft
+    depends_on:
+      - page_home
+    notes: Demonstrates field wiring with local mocks only.

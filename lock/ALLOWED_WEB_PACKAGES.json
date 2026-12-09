@@ -1,0 +1,12 @@
+{
+  "description": "Prototype-phase allowlist for apps/web/package.json. Anything else needs lock/DEVIATIONS.yaml (status: proposed).",
+  "dependencies": ["next", "react", "react-dom"],
+  "devDependencies": [
+    "@types/node",
+    "@types/react",
+    "@types/react-dom",
+    "typescript",
+    "eslint",
+    "eslint-config-next"
+  ]
+}

@@ -1,0 +1,44 @@
+# Field registry — visual/form fields that must survive into engineering handoff.
+# Keep ids stable once client review starts.
+
+version: 1
+fields:
+  - id: fld_full_name
+    page_id: page_sample_contact
+    name: full_name
+    label: نام و نام خانوادگی
+    type: text
+    required: true
+    validation_ui: non_empty
+    entity_hint: contact_request
+
+  - id: fld_email
+    page_id: page_sample_contact
+    name: email
+    label: ایمیل
+    type: email
+    required: true
+    validation_ui: email_format
+    entity_hint: contact_request
+
+  - id: fld_topic
+    page_id: page_sample_contact
+    name: topic
+    label: موضوع
+    type: select
+    required: true
+    validation_ui: one_of
+    options:
+      - عمومی
+      - پشتیبانی
+      - همکاری
+    entity_hint: contact_request
+
+  - id: fld_message
+    page_id: page_sample_contact
+    name: message
+    label: پیام
+    type: textarea
+    required: true
+    validation_ui: non_empty
+    entity_hint: contact_request

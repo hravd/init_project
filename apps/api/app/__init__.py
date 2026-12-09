@@ -1,0 +1,1 @@
+# Locked FastAPI stub package.

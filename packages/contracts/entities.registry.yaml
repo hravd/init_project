@@ -1,0 +1,17 @@
+# Entities inferred from approved UI — engineering input for future DB/API.
+# Do not invent production schema here; describe what the UI implies.
+
+version: 1
+entities:
+  - id: contact_request
+    label: Contact request
+    source_pages:
+      - page_sample_contact
+    fields:
+      - fld_full_name
+      - fld_email
+      - fld_topic
+      - fld_message
+    notes: >
+      Prototype-only implication from the sample contact form.
+      Final table/API design is owned by engineering after client approval.

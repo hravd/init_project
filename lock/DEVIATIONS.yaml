@@ -1,0 +1,18 @@
+# Out-of-stack register. Product/AI Studio may ADD items with status: proposed only.
+# Engineering reviews and sets status to accepted | rejected | deferred.
+# Required fields per item: id, kind, what, why, pages_affected, status
+#
+# kind: package | framework | structure | infra
+
+version: 1
+deviations: []
+
+# Example (keep commented; copy when needed):
+# - id: DEV-001
+#   kind: package
+#   what: "framer-motion"
+#   why: "page transition requested by client on /onboarding"
+#   pages_affected:
+#     - /onboarding
+#   status: proposed
+#   noted_at: "2026-01-01"

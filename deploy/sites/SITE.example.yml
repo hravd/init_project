@@ -1,0 +1,21 @@
+# InFProdSrv-shaped site YAML placeholder — NOT bound to a live server.
+# Copy/rename and fill only when engineering selects a real site + server.
+# Validate on target host with: sudo /srv/platform/bin/inf-site-validate ...
+#
+# Forbidden legacy keys: app_port, app_bind, container_name, db_user
+
+name: example
+domain: example.invalid
+aliases: []
+frontend: next
+memory: 512M
+mail: false
+tls: letsencrypt
+listen: 127.0.0.1:3024
+container: inf-example-web
+database: db-example
+db_owner: db-example-owner
+db_app: db-example-usr
+ssl_basename: example
+public_base_url: https://example.invalid
+notes: Placeholder only. init_project has server: none until engineering binds a target.
